@@ -198,8 +198,7 @@ resultados/
   - São 100 002 lançamentos (2 kernels × 50 001 gerações). O acumulado é de 1,86 s (20,90%) na Intel e 14,28 s (27,33%) na AMD.
   - Dividindo pelo número de lançamentos, a lacuna média é de ≈ 19 µs por lançamento na Intel e ≈ 143 µs na AMD. Pequena em cada vez, mas multiplicada por 100 mil.
 - **Estabilidade:** os desvios padrão são baixos (na AMD, ±0,56 s no kernel e ±0,93 s no total), então as 3 repetições são consistentes.
-- **Oportunidade de otimização:** reduzir as chamadas de enfileiramento, por exemplo fundindo kernels ou trocando o `copy_back` por *ping-pong* de buffers (alternar os ponteiros no host). Isso cortaria os lançamentos de 100 002 para 50 001 e eliminaria metade do tráfego compulsório. Não foi implementado neste trabalho.
----
+
  
 ## 4. Medição externa com `/usr/bin/time -v` (Seção 3.2.3)
  
